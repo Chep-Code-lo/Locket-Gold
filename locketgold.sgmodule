@@ -1,7 +1,4 @@
-#!name=Locket Gold VIP - TwoDN
-#!desc=Mở khóa Locket Gold VIP + AI Filter + Photobooth. Hỗ trợ bởi Two1710.
-#!author=Two1710
-#!howtouse=Shadowrocket
+
 
 [Rule]
 AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT
