@@ -1,0 +1,10 @@
+name = "locket-gold"
+main = "src/index.js"
+compatibility_date = "2024-09-01"
+
+[[kv_namespaces]]
+binding = "KV_STORE"
+id = "c4df1fc70d694bd2b241e2493b9df916"
+
+[vars]
+MODELAPI_BASE_URL = "https://modelapi.vn/v1"
